@@ -63,7 +63,10 @@ The project already includes several shadcn/ui components (button, dialog, avata
 
 ## What I Want to Build
 
-Basic todo list app with the ability for users to add, remove, update, complete and view todos.
+Build Marketing page for Complinace-Tech for UK with attaractive Name as BRITS-AI target have best marketing copy and once user Sign-in the user should be able to Navigate the Dasbhoard with multiple layers
+ `/dashboard` - Protected dashboard page (requires authentication)
+  - `/Company Search` - Should have search bar with search button
+
 
 ## Request
 
